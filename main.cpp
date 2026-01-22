@@ -8,9 +8,9 @@ using namespace std;
 //--
 TEST_CASE("Creating a Rational Number")  
 { 
-	RationalNumber num1("123.456");
+	RationalNumber num1("124.456");
 
-	REQUIRE(num1.getCharacteristic() == 123);
+	REQUIRE(num1.getCharacteristic() == 124);
 	REQUIRE(num1.getNumerator() == 456);
 	REQUIRE(num1.getDenominator() == 1000);
 
